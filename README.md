@@ -195,6 +195,18 @@ Metadata включает `doc_id`, `title`, `category`, `source_type`, `source_
 
 [Security boundaries](docs/security.md). Private policy, host addresses, dumps и operational recovery data не входят в репозиторий.
 
+## Подготовка отклика для владельца
+
+[MAG Case Studio](https://github.com/malexandro174-tech/mag-case-studio) использует публичные карточки этого консультанта для подбора опыта под заказ. Владелец получает черновик, ссылки на доказательства и подходящие скриншоты. Текст заказа обрабатывается локально. Связь с Solution Matcher сохраняется через поле `case_id`.
+
+Экспорт версии каталога из клона консультанта:
+
+```bash
+python tools/export_case_studio.py --out portfolio-cases.json
+```
+
+Экспорт читает файлы из коммита Git, проверяет контрольные суммы манифеста и отбирает документы с признаками `public_safe` и `portfolio`. Пользовательский интерфейс консультанта и его рабочая база данных для этого не требуются.
+
 ## Quick Start
 
 ### A. Public demo
