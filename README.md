@@ -118,13 +118,13 @@ Production использует существующий FastAPI process и су
 
 ## База знаний
 
-**25 public-safe Markdown documents**: один документ — одна тема. Категории: `faq`, `portfolio`, `process`, `profile`, `security`, `services`, `technology`.
+**27 public-safe Markdown documents**: один документ — одна тема. Категории: `faq`, `portfolio`, `process`, `profile`, `security`, `services`, `technology`.
 
 Metadata включает `doc_id`, `title`, `category`, `source_type`, `source_url`, `version`, `updated_at`, `confidentiality`, `public_safe`, tags и technologies. Portfolio документы дополнительно содержат `case_id`. Manifest фиксирует content hashes.
 
 Материалы проверяются на секреты, private infrastructure и PII. Реальные клиентские переписки и leads не входят в корпус. Исторический кейс не означает, что его runtime сейчас запущен.
 
-Приёмка проведена на production corpus **1.0.1**. Публичная копия **1.0.2** уточняет историческую формулировку двух документов о FAQ v1 и убирает внутреннюю историю разработки; production KB этой публикацией не менялась. [Knowledge overview](docs/knowledge-base.md) · [25 документов](knowledge/public) · [manifest](knowledge/MANIFEST.json).
+Приёмка проведена на production corpus **1.0.1**. Публичная копия **1.0.3** добавляет два проверенных кейса — Прайсбюро и контроль остатков WB/Ozon. Версия **1.0.2** уточняет историческую формулировку двух документов о FAQ v1 и убирает внутреннюю историю разработки; production KB этой публикацией не менялась. [Knowledge overview](docs/knowledge-base.md) · [27 документов](knowledge/public) · [manifest](knowledge/MANIFEST.json).
 
 ## Результаты приёмки
 
@@ -236,7 +236,7 @@ python -m pytest -q
 
 ```text
 src/portfolio_rag/       # RAG logic, configurable adapters, public API integration
-knowledge/public/       # 25 Markdown documents
+knowledge/public/       # 27 Markdown documents
 knowledge/MANIFEST.json # Publication corpus versions and hashes
 schema/                 # Non-destructive schema definition; no roles/secrets/data
 web/                    # Actual consultant widget fragment, CSS and JS

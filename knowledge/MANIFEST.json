@@ -1,5 +1,5 @@
 {
-  "publication_version": "1.0.2",
+  "publication_version": "1.0.3",
   "accepted_production_corpus_version": "1.0.1",
   "documents": [
     {
@@ -37,6 +37,14 @@
     {
       "file": "public/case-public-consultant.md",
       "sha256": "ba214de62c68cce76dcade2d4d3f1a0c91a6da32a67e4f1e00a6d3e8c7523d4b"
+    },
+    {
+      "file": "public/case-stock-cover-alerts.md",
+      "sha256": "fc00c58fc30d2c39dd65a41e5c55c7adb99c19e1d916d5a508ad3336c199b6e9"
+    },
+    {
+      "file": "public/case-telegram-price-desk.md",
+      "sha256": "9c699c23c4d794b3201a1e3492fca2509068580f4fa12e9d836ecfd2044581a8"
     },
     {
       "file": "public/case-writer-rag.md",

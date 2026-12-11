@@ -3,7 +3,7 @@ from pathlib import Path
 ROOT=Path(__file__).parents[1]
 def test_knowledge_manifest_and_metadata():
     manifest=json.loads((ROOT/'knowledge/MANIFEST.json').read_text())
-    assert len(manifest['documents'])==25
+    assert len(manifest['documents'])==27
     for item in manifest['documents']:
         p=ROOT/'knowledge'/item['file'];assert hashlib.sha256(p.read_bytes()).hexdigest()==item['sha256']
         text=p.read_text(encoding='utf-8');metadata=text.split('---',2)[1]
